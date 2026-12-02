@@ -1,0 +1,7 @@
+SITE VITRINE — Hugo Cauchy-Clerc Arnould
+
+Ouvrir index.html dans un navigateur. Pour héberger, déposer index.html et le dossier assets ensemble à la racine du site statique. Aucun serveur applicatif nécessaire.
+
+Avant publication : vérifier les droits de diffusion de tous les visuels et résultats, y compris les travaux de laboratoire et les collaborations. Le projet médical est présenté sans détails ni visuels : la page 20 du portfolio PDF a été remplacée par un avis de diffusion, en raison de la mention CONFIDENTIEL dans la revue de projet. Le CV PDF et le portfolio PDF contiennent des coordonnées personnelles (téléphone et courriel) ; valider leur diffusion. Aucun site n’est actuellement publié.
+
+Sources : CV généraliste et portfolio 2026 fournis ; liens DOI/HAL issus du portfolio. Les résultats scientifiques sont collectifs.
